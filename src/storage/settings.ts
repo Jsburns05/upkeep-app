@@ -4,7 +4,7 @@ export type AppSettings = {
   enableMileagePerJob: boolean;
 };
 
-const KEY = "upkeep.settings.v1";
+const KEY = "TaskLab.settings.v1";
 
 const DEFAULTS: AppSettings = {
   enableMileagePerJob: true,

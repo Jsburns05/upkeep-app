@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "UpKeep",
-    "slug": "upkeep-app",
+    "name": "TaskLab",
+    "slug": "TaskLab-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "upkeepapp",
+    "scheme": "TaskLabapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -20,7 +20,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.jmbsolutions.upkeep"
+      "package": "com.jmbsolutions.TaskLab"
     },
     "web": {
       "output": "static",
@@ -31,7 +31,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/upkeep-logo.png",
+          "image": "./assets/TaskLab-logo.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#0B1220",

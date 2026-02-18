@@ -39,7 +39,7 @@ export function LoadingScreen({ message = "Loading…", logoSource }: Props) {
         {logoSource ? (
           <Image source={logoSource} style={{ width: 96, height: 96 }} resizeMode="contain" />
         ) : (
-          <Text style={{ color: colors.text, fontWeight: "900", fontSize: 20 }}>UpKeep</Text>
+          <Text style={{ color: colors.text, fontWeight: "900", fontSize: 20 }}>TaskLab</Text>
         )}
       </View>
 

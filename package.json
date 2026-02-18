@@ -1,5 +1,5 @@
 {
-  "name": "upkeep.app",
+  "name": "TaskLab.app",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {

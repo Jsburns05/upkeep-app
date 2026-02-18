@@ -11,13 +11,13 @@ export function HeaderLogo() {
       }}
     >
       <Image
-        source={require("../../assets/upkeep-logo.png")}
+        source={require("../../assets/TaskLab-logo.png")}
         style={{
           height: 200,
           width: 220,
           resizeMode: "contain",
         }}
-        accessibilityLabel="UpKeep"
+        accessibilityLabel="TaskLab"
       />
     </View>
   );

@@ -22,7 +22,7 @@ export type Invoice = {
   id: string;
   workOrderId: string;
 
-  businessName: string; // "UpKeep Home & Office Services"
+  businessName: string; // "TaskLab Home & Office Services"
   legalName: string; // "JMB Solutions LLC"
 
   customerName?: string;

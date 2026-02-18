@@ -2,7 +2,7 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import type { Customer } from "../data/customers";
 
-const KEY = "upkeep_customers_v1";
+const KEY = "TaskLab_customers_v1";
 
 function nowIso() {
   return new Date().toISOString();

@@ -68,7 +68,7 @@ export function buildInvoiceHtml(inv: Invoice) {
       <div class="page">
         <div class="row">
           <div>
-            <p class="h1">${esc(inv.businessName || "UpKeep Home & Office Services")}</p>
+            <p class="h1">${esc(inv.businessName || "TaskLab Home & Office Services")}</p>
             <p class="muted">${esc(inv.legalName || "JMB Solutions LLC")}</p>
             <p class="muted">Invoice</p>
           </div>
@@ -136,7 +136,7 @@ export function buildInvoiceHtml(inv: Invoice) {
         </div>
 
         <p class="muted" style="margin-top:18px;">
-          Thank you for choosing UpKeep Home & Office Services.
+          Thank you for choosing TaskLab Home & Office Services.
         </p>
       </div>
     </body>

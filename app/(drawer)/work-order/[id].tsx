@@ -3,16 +3,16 @@ import { useFocusEffect } from "@react-navigation/native";
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import React, { useCallback, useMemo, useState } from "react";
 import {
-  Alert,
-  Image,
-  Modal,
-  Platform,
-  Pressable,
-  ScrollView,
-  Text,
-  TextInput,
-  useWindowDimensions,
-  View,
+    Alert,
+    Image,
+    Modal,
+    Platform,
+    Pressable,
+    ScrollView,
+    Text,
+    TextInput,
+    useWindowDimensions,
+    View,
 } from "react-native";
 
 import DateTimePicker from "@react-native-community/datetimepicker";
@@ -23,10 +23,10 @@ import { loadCustomers } from "../../../src/storage/customers";
 
 import type { Invoice, MoneyLineItem, WorkOrder, WorkOrderStatus } from "../../../src/data/types";
 import {
-  deleteWorkOrder,
-  getWorkOrderById,
-  setWorkOrderStatus,
-  updateWorkOrder,
+    deleteWorkOrder,
+    getWorkOrderById,
+    setWorkOrderStatus,
+    updateWorkOrder,
 } from "../../../src/storage/workOrders";
 
 import { createInvoice, findInvoiceByWorkOrderId } from "../../../src/storage/invoices";
@@ -397,7 +397,7 @@ export default function EditWorkOrderScreen() {
         id: invId,
         workOrderId: String(id),
 
-        businessName: "UpKeep Home & Office Services",
+        businessName: "TaskLab Home & Office Services",
         legalName: "JMB Solutions LLC",
 
         customerId,

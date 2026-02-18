@@ -55,7 +55,7 @@ export default function SettingsScreen() {
       <View style={ui.card}>
         <Text style={{ color: colors.mutedText, marginBottom: 4 }}>App Info</Text>
         <Text style={{ color: colors.text }}>
-          UpKeep v1.0{"\n"}JMB Solutions LLC.
+          TaskLab v1.0{"\n"}JMB Solutions LLC.
         </Text>
       </View>
     </View>
